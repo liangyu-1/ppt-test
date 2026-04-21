@@ -1,0 +1,7 @@
+[ollama]
+base_url = "http://127.0.0.1:11434"
+model = "qwen3:latest"
+timeout = 120
+
+[analysis]
+language = "zh-CN"
